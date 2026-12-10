@@ -1,6 +1,6 @@
 # Applied AI Solutions for Business and Technology<br>
 
-**Student Name: Saisruthi Arepalli**<br>
+**Saisruthi Arepalli**<br>
 
 ## Introduction<br>
 
